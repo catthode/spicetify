@@ -272,9 +272,25 @@ a,
   color: var(--catthode-wheat);
 }
 
+/* Library saves use a generated SVG checkmark animation that ships with
+   Spotify's hard-coded green. Keep the active control and its animation in
+   the same warm Catthode clay tone. */
 .main-addButton-active,
-.control-button-heart[aria-checked="true"] {
-  color: var(--spice-red) !important;
+.control-button-heart[aria-checked="true"],
+[aria-label="Remove from Your Library"] {
+  color: var(--catthode-clay) !important;
+}
+
+/* The animation's group is always named _R_G, so token overrides alone do
+   not reach its inline fill and stroke declarations. */
+[id="_R_G"] *:not([stroke="none"]) {
+  stroke: var(--catthode-clay) !important;
+}
+
+[id="_R_G"] *:not([fill="none"]),
+[id="_R_G"] stop {
+  fill: var(--catthode-clay) !important;
+  stop-color: var(--catthode-clay) !important;
 }
 
 .playback-bar__progress-time {
