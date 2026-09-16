@@ -98,6 +98,158 @@ body,
   box-shadow: inset 3px 0 var(--spice-button);
 }
 
+/* Navigation and top-bar controls that do not inherit the theme tokens. */
+.main-navBar-navBarLink,
+.main-yourLibraryX-navLink,
+.main-createPlaylistButton-button,
+.main-rootlist-rootlistItemLink {
+  color: var(--catthode-tan) !important;
+}
+
+.main-navBar-navBarLink:hover,
+.main-yourLibraryX-navLink:hover,
+.main-createPlaylistButton-button:hover,
+.main-rootlist-rootlistItemLink:hover {
+  color: var(--catthode-wheat) !important;
+  background-color: var(--spice-card) !important;
+}
+
+.Root__top-bar header button:not(.x-searchInput-searchInputClearButton),
+.Root__top-bar header .main-topBar-button,
+.main-topBar-container button:not(.x-searchInput-searchInputClearButton),
+.main-topBar-container .main-topBar-button {
+  color: var(--catthode-tan) !important;
+  background-color: var(--spice-main-elevated) !important;
+  border: 1px solid transparent;
+}
+
+.Root__top-bar header button:not(.x-searchInput-searchInputClearButton):hover,
+.Root__top-bar header .main-topBar-button:hover,
+.main-topBar-container button:not(.x-searchInput-searchInputClearButton):hover,
+.main-topBar-container .main-topBar-button:hover {
+  color: var(--catthode-wheat) !important;
+  background-color: var(--spice-card) !important;
+  border-color: var(--spice-misc);
+}
+
+.main-topBar-container .x-searchInput-searchInputInput,
+.Root__top-bar .x-searchInput-searchInputInput {
+  color: var(--catthode-wheat) !important;
+  background-color: var(--spice-card) !important;
+  border: 1px solid var(--spice-misc) !important;
+}
+
+.main-topBar-container .x-searchInput-searchInputInput::placeholder,
+.Root__top-bar .x-searchInput-searchInputInput::placeholder {
+  color: var(--spice-subtext) !important;
+}
+
+.main-topBar-container .x-searchInput-searchInputInput:focus,
+.Root__top-bar .x-searchInput-searchInputInput:focus {
+  border-color: var(--catthode-amber) !important;
+  box-shadow: 0 0 0 1px var(--catthode-amber);
+}
+
+/* Secondary now-playing controls and the right-side buddy feed. */
+.Root__now-playing-bar .control-button,
+.Root__now-playing-bar .main-shuffleButton-button,
+.Root__now-playing-bar .main-skipForwardButton-button,
+.Root__now-playing-bar .main-skipBackButton-button {
+  color: var(--catthode-tan) !important;
+}
+
+.Root__now-playing-bar .control-button:hover,
+.Root__now-playing-bar .main-shuffleButton-button:hover,
+.Root__now-playing-bar .main-skipForwardButton-button:hover,
+.Root__now-playing-bar .main-skipBackButton-button:hover,
+.Root__now-playing-bar .main-shuffleButton-button.main-shuffleButton-active {
+  color: var(--catthode-wheat) !important;
+}
+
+.Root__right-sidebar .main-buddyFeed-activityMetadata,
+.Root__right-sidebar .main-buddyFeed-username a,
+.Root__right-sidebar .main-buddyFeed-artistAndTrackName a,
+.Root__right-sidebar .main-buddyFeed-playbackContextLink {
+  color: var(--catthode-tan) !important;
+}
+
+.Root__right-sidebar .main-buddyFeed-username a:hover,
+.Root__right-sidebar .main-buddyFeed-artistAndTrackName a:hover,
+.Root__right-sidebar .main-buddyFeed-playbackContextLink:hover {
+  color: var(--catthode-wheat) !important;
+}
+
+/* Library filter, dropdown, and toggle states. */
+.x-filterBox-filterInput,
+.main-dropDown-dropDown {
+  color: var(--catthode-wheat) !important;
+  background-color: var(--spice-card) !important;
+  border: 1px solid var(--spice-misc) !important;
+}
+
+.x-filterBox-filterInput:focus,
+.main-dropDown-dropDown:hover:not(:disabled),
+.main-dropDown-dropDown:focus {
+  background-color: var(--spice-highlight) !important;
+  border-color: var(--catthode-amber) !important;
+  outline: none;
+}
+
+.x-filterBox-filterInput::placeholder {
+  color: var(--spice-subtext) !important;
+}
+
+.x-filterBox-searchIcon {
+  color: var(--catthode-tan) !important;
+}
+
+.x-toggle-indicatorWrapper {
+  background-color: var(--spice-card) !important;
+}
+
+.x-toggle-indicatorWrapper .x-toggle-indicator {
+  background-color: var(--catthode-tan) !important;
+}
+
+input:checked ~ .x-toggle-indicatorWrapper {
+  background-color: var(--catthode-amber) !important;
+}
+
+input:checked ~ .x-toggle-indicatorWrapper .x-toggle-indicator {
+  background-color: var(--catthode-wheat) !important;
+}
+
+input:focus-visible ~ .x-toggle-indicatorWrapper {
+  outline: 2px solid var(--catthode-gold);
+  outline-offset: 2px;
+}
+
+/* Home shortcut equalizers, duplicate-track dialogs, and context menus. */
+.view-homeShortcutsGrid-equaliser {
+  background-image: var(--spice-equalizer) !important;
+  background-size: cover;
+}
+
+.GenericModal .main-duplicateTrackModal-container {
+  color: var(--catthode-tan);
+  background-color: var(--spice-card);
+  border: 1px solid var(--spice-misc);
+}
+
+.GenericModal .main-duplicateTrackModal-container button:first-child {
+  color: var(--catthode-gold) !important;
+}
+
+.GenericModal .main-duplicateTrackModal-container button:first-child:hover {
+  color: var(--catthode-amber) !important;
+}
+
+.main-contextMenu-menuItemButton:hover,
+.main-contextMenu-menuItemButton:not([aria-checked="true"]):focus {
+  color: var(--catthode-wheat) !important;
+  background-color: var(--spice-highlight) !important;
+}
+
 .main-playButton-PlayButton.main-playButton-primary,
 button[data-encore-id="buttonPrimary"] {
   --background-base: var(--catthode-amber);
