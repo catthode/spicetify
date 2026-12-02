@@ -1,5 +1,12 @@
 {
   "name": "Spicetify",
-  "icon": "fa-brands fa-spotify",
-  "description": "Warm OLED theme for Spotify through Spicetify."
+  "description": "Warm OLED styling for Spotify through Spicetify's theme system.",
+  "keywords": "spotify spicetify music theme marketplace",
+  "icon": {
+    "glyph": "♫"
+  },
+  "install": {
+    "text": "spicetify config current_theme Catthode",
+    "copy": "spicetify config current_theme Catthode color_scheme Catthode && spicetify apply"
+  }
 }
